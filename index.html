@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WARKOP BASMALLAH | Halal Coffee, Tea & Cozy Hangout in Benjeng, Gresik</title>
+    <meta name="description" content="WARKOP BASMALLAH in Benjeng, Gresik — Rated 4.8★ (33 Google Reviews). Enjoy 100% Halal Indonesian coffee, tea, comfort food, free parking, and a cozy laptop-friendly atmosphere daily from 6:00 AM to 2:00 AM.">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    },
+                    colors: {
+                        ivory: '#FAF8F5',
+                        sage: {
+                            50: '#F3F7F5',
+                            100: '#EBF1EE',
+                            200: '#D8E3DD',
+                        },
+                        forest: {
+                            700: '#1E4C40',
+                            800: '#194136',
+                            900: '#14362D',
+                            950: '#0D241E',
+                        },
+                        gold: {
+                            300: '#F3D28B',
+                            400: '#E4B85A',
+                            500: '#D49E35',
+                            600: '#B07D1C',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .islamic-arch {
+            border-radius: 9999px 9999px 2rem 2rem;
+        }
+        .ambient-bg {
+            background: radial-gradient(circle at 85% 15%, rgba(212, 158, 53, 0.12) 0%, transparent 50%),
+                        radial-gradient(circle at 12% 85%, rgba(20, 54, 45, 0.06) 0%, transparent 50%);
+        }
+        .rating-glow {
+            box-shadow: 0 10px 30px -5px rgba(212, 158, 53, 0.35), 0 0 0 1px rgba(212, 158, 53, 0.45);
+        }
+        .star-shine {
+            filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.75));
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-ivory text-forest-900 font-sans antialiased selection:bg-forest-900 selection:text-gold-300">
+
+    <!-- 1. Top Bismillah Calligraphy Bar -->
+    <div class="bg-forest-900 text-gold-300 py-3 px-4 sm:px-8 border-b border-gold-500/30">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center">
+            <p class="font-arabic text-2xl sm:text-[26px] tracking-wide leading-none text-gold-300" dir="rtl" lang="ar">
+                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+            </p>
+            <p class="text-xs sm:text-[13px] text-sage-100/95 font-medium tracking-wide">
+                In the name of Allah, the Most Gracious, the Most Merciful • 100% Halal
+            </p>
+        </div>
+    </div>
+
+    <!-- 2. Responsive Navigation Bar (Mobile, Tablet & Desktop/PC) -->
+    <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-sage-200/90">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 h-20 lg:h-24 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 lg:w-12 lg:h-12 rounded-t-full rounded-b-xl bg-forest-900 border border-gold-500/60 flex items-center justify-center text-gold-400 shadow-sm group-hover:bg-forest-800 transition">
+                    <i class="fa-solid fa-mosque text-lg"></i>
+                </div>
+                <div>
+                    <span class="font-serif text-base sm:text-xl font-bold text-forest-950 tracking-tight block leading-tight">WARKOP BASMALLAH</span>
+                    <span class="text-[11px] sm:text-xs text-gold-600 font-semibold tracking-wide block">Benjeng, Gresik • East Java</span>
+                </div>
+            </a>
+
+            <!-- Desktop & Large Tablet Navigation -->
+            <nav class="hidden md:flex items-center gap-6 lg:gap-9 text-sm font-semibold text-forest-900/85">
+                <a href="#home" class="hover:text-gold-600 transition">Home</a>
+                <a href="#menu" class="hover:text-gold-600 transition">Menu</a>
+                <a href="#amenities" class="hover:text-gold-600 transition">Amenities</a>
+                <a href="#reviews" class="hover:text-gold-600 transition">Reviews</a>
+                <a href="#location" class="hover:text-gold-600 transition">Location</a>
+            </nav>
+
+            <!-- WhatsApp Order Button + Mobile Menu Button -->
+            <div class="flex items-center gap-2.5 sm:gap-3">
+                <button onclick="toggleCartDrawer()" class="inline-flex items-center gap-2 bg-forest-900 hover:bg-forest-800 text-ivory px-4 sm:px-5 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold transition shadow-md">
+                    <i class="fa-brands fa-whatsapp text-base text-gold-400"></i>
+                    <span class="hidden sm:inline">Order via WhatsApp</span>
+                    <span class="sm:hidden">Order</span>
+                    <span id="cart-count-badge" class="bg-gold-500 text-forest-950 text-xs font-extrabold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+
+                <button onclick="toggleMobileMenu()" aria-label="Toggle Navigation" class="md:hidden p-2.5 rounded-xl bg-sage-100 text-forest-900 hover:bg-sage-200 transition">
+                    <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-drawer" class="hidden md:hidden bg-ivory border-b border-sage-200 px-4 py-5 space-y-1.5 shadow-lg">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-forest-900 hover:bg-sage-100 transition">Home</a>
+            <a href="#menu" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-forest-900 hover:bg-sage-100 transition">Menu</a>
+            <a href="#amenities" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-forest-900 hover:bg-sage-100 transition">Amenities</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-forest-900 hover:bg-sage-100 transition">Reviews</a>
+            <a href="#location" onclick="toggleMobileMenu()" class="block px-4 py-3 rounded-xl font-semibold text-forest-900 hover:bg-sage-100 transition">Location</a>
+        </div>
+    </header>
+
+    <!-- 3. Responsive Hero Section (Mobile Stacked / Tablet & PC Split) -->
+    <section id="home" class="ambient-bg py-14 sm:py-20 lg:py-28 border-b border-sage-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6 sm:space-y-8">
+                    <!-- Bright & Gleaming Rating Badge + Hours -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                        <a href="#reviews" class="rating-glow inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-gradient-to-r from-amber-50 via-gold-300/30 to-amber-50 border border-gold-500 text-forest-950 text-xs sm:text-sm font-bold hover:scale-[1.02] transition">
+                            <span class="flex items-center gap-0.5 text-amber-400 star-shine">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </span>
+                            <span class="text-forest-950 font-extrabold">4.8 / 5.0</span>
+                            <span class="text-gold-600 font-semibold">(33 Google Reviews)</span>
+                        </a>
+
+                        <span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-forest-900 text-gold-300 text-xs sm:text-sm font-semibold shadow-sm">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span>Open Daily • 6:00 AM – 2:00 AM</span>
+                        </span>
+                    </div>
+
+                    <h1 class="font-serif text-3xl sm:text-5xl xl:text-[56px] font-bold text-forest-950 leading-[1.15]">
+                        Authentic Indonesian Warkop &amp; <span class="text-gold-600 italic">Halal Hospitality</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base lg:text-lg text-forest-800/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welcome to <strong class="font-semibold text-forest-950">WARKOP BASMALLAH</strong> in Benjeng, Gresik. Enjoy freshly brewed Indonesian coffee, soothing traditional teas, and comforting Halal snacks in a calm, laptop-friendly space open daily until 2:00 AM.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 sm:gap-4 pt-1">
+                        <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-forest-900 hover:bg-forest-800 text-ivory font-semibold px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base transition shadow-md">
+                            <span>Explore Menu &amp; Order</span>
+                            <i class="fa-solid fa-arrow-down text-xs text-gold-400"></i>
+                        </a>
+                        <a href="https://maps.app.goo.gl/CFrMFuvMcj27n2Cb8" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-sage-100 hover:bg-sage-200 text-forest-950 border border-gold-500/50 font-semibold px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base transition">
+                            <i class="fa-solid fa-location-dot text-gold-600"></i>
+                            <span>Open in Google Maps</span>
+                        </a>
+                    </div>
+
+                    <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-x-7 gap-y-2.5 text-xs sm:text-sm text-forest-800/85 font-medium">
+                        <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-gold-600"></i> 100% Halal</span>
+                        <span class="inline-flex items-center gap-2"><i class="fa-solid fa-laptop text-gold-600"></i> Laptop-Friendly</span>
+                        <span class="inline-flex items-center gap-2"><i class="fa-solid fa-square-parking text-gold-600"></i> Free Parking</span>
+                    </div>
+                </div>
+
+                <!-- Right Column: Islamic Arch Showcase -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="w-full max-w-xs sm:max-w-md p-3.5 sm:p-5 rounded-t-full rounded-b-[2.5rem] bg-sage-100 border border-gold-500/50 shadow-xl">
+                        <div class="relative overflow-hidden islamic-arch aspect-[4/5] bg-forest-900">
+                            <img 
+                                src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80" 
+                                alt="Kopi Tubruk & Halal Hospitality at Warkop Basmallah Benjeng Gresik" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x750/14362D/FAF8F5?text=WARKOP+BASMALLAH';"
+                                class="w-full h-full object-cover hover:scale-105 transition duration-700"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-forest-950/90 via-forest-950/20 to-transparent"></div>
+                            <div class="absolute bottom-6 left-6 right-6 text-ivory space-y-1">
+                                <span class="inline-block px-3 py-1 rounded-full bg-gold-500 text-forest-950 text-xs font-extrabold tracking-wide">
+                                    4.8★ BENJENG FAVORITE
+                                </span>
+                                <p class="font-serif text-xl sm:text-2xl font-bold text-white leading-snug">Kopi Tubruk &amp; Warm Night Hangouts</p>
+                                <p class="text-xs text-sage-100/90">Dine-In • Outdoor Seating • Takeout</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Authentic Indonesian Warkop Menu (in IDR / Rp) -->
+    <section id="menu" class="py-16 sm:py-24 lg:py-28 bg-ivory border-b border-sage-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">100% Halal Menu • Prices in IDR</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-forest-950">Warkop Basmallah Specialties</h2>
+                <p class="text-sm sm:text-base text-forest-800/80 leading-relaxed">
+                    Freshly prepared coffee, tea, and comforting snacks. Add items and order directly via WhatsApp.
+                </p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex items-center justify-start sm:justify-center gap-2.5 sm:gap-3 overflow-x-auto no-scrollbar pb-3 mb-10 sm:mb-12" role="tablist">
+                <button onclick="filterMenu('all')" data-category="all" class="category-tab active shrink-0 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-forest-900 text-ivory transition shadow-sm">
+                    All Items
+                </button>
+                <button onclick="filterMenu('coffee')" data-category="coffee" class="category-tab shrink-0 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-sage-100 text-forest-900 hover:bg-sage-200 transition">
+                    Signature Coffee
+                </button>
+                <button onclick="filterMenu('tea')" data-category="tea" class="category-tab shrink-0 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-sage-100 text-forest-900 hover:bg-sage-200 transition">
+                    Tea &amp; Refreshments
+                </button>
+                <button onclick="filterMenu('food')" data-category="food" class="category-tab shrink-0 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-sage-100 text-forest-900 hover:bg-sage-200 transition">
+                    Indonesian Comfort Food &amp; Snacks
+                </button>
+            </div>
+
+            <!-- Responsive Menu Grid (1 col mobile, 2 cols tablet & PC/desktop) -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 lg:gap-10"></div>
+
+            <!-- Cash-Only Notice -->
+            <div class="mt-10 sm:mt-12 text-center">
+                <span class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-sage-100 border border-sage-200 text-xs sm:text-sm text-forest-900 font-medium">
+                    <i class="fa-solid fa-money-bill-wave text-gold-600"></i>
+                    <span>Payment Policy: <strong>Cash-Only</strong> at Warkop Basmallah (All prices in IDR)</span>
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Amenities & Atmosphere -->
+    <section id="amenities" class="py-16 sm:py-24 lg:py-28 bg-sage-50 border-b border-sage-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Verified Guest Highlights</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-forest-950">Why Guests Love Us</h2>
+                <p class="text-sm sm:text-base text-forest-800/80 leading-relaxed">
+                    Built for relaxed hangouts, focused study sessions, and warm Indonesian hospitality.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
+                <div class="bg-ivory p-6 sm:p-8 lg:p-10 rounded-3xl border border-sage-200 shadow-sm hover:border-gold-500/60 transition space-y-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-forest-900 text-gold-400 flex items-center justify-center text-xl sm:text-2xl">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-forest-950">Great Coffee &amp; Tea Selection</h3>
+                    <p class="text-sm text-forest-800/80 leading-relaxed">
+                        Loved for authentic Kopi Tubruk Gresik, creamy Kopi Susu Gula Aren, and freshly brewed Indonesian teas.
+                    </p>
+                </div>
+
+                <div class="bg-ivory p-6 sm:p-8 lg:p-10 rounded-3xl border border-sage-200 shadow-sm hover:border-gold-500/60 transition space-y-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-forest-900 text-gold-400 flex items-center justify-center text-xl sm:text-2xl">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-forest-950">Laptop-Friendly &amp; Cozy Vibe</h3>
+                    <p class="text-sm text-forest-800/80 leading-relaxed">
+                        A peaceful, casual atmosphere ideal for students, remote work, and friendly conversation.
+                    </p>
+                </div>
+
+                <div class="bg-ivory p-6 sm:p-8 lg:p-10 rounded-3xl border border-sage-200 shadow-sm hover:border-gold-500/60 transition space-y-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-forest-900 text-gold-400 flex items-center justify-center text-xl sm:text-2xl">
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-forest-950">Open Late Until 2:00 AM</h3>
+                    <p class="text-sm text-forest-800/80 leading-relaxed">
+                        Open daily from 6:00 AM to 2:00 AM for morning coffee, afternoon breaks, and late-night hangouts.
+                    </p>
+                </div>
+
+                <div class="bg-ivory p-6 sm:p-8 lg:p-10 rounded-3xl border border-sage-200 shadow-sm hover:border-gold-500/60 transition space-y-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-forest-900 text-gold-400 flex items-center justify-center text-xl sm:text-2xl">
+                        <i class="fa-solid fa-chair"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-forest-950">Dine-In, Outdoor &amp; Takeout</h3>
+                    <p class="text-sm text-forest-800/80 leading-relaxed">
+                        Enjoy comfortable indoor seating, breezy outdoor tables, or quick takeout orders.
+                    </p>
+                </div>
+
+                <div class="bg-ivory p-6 sm:p-8 lg:p-10 rounded-3xl border border-sage-200 shadow-sm hover:border-gold-500/60 transition space-y-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-forest-900 text-gold-400 flex items-center justify-center text-xl sm:text-2xl">
+                        <i class="fa-solid fa-square-parking"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-forest-950">Free On-Site &amp; Street Parking</h3>
+                    <p class="text-sm text-forest-800/80 leading-relaxed">
+                        Easy arrival with a free parking lot and convenient free street parking along Jl. Raya Klampok.
+                    </p>
+                </div>
+
+                <div class="bg-ivory p-6 sm:p-8 lg:p-10 rounded-3xl border border-sage-200 shadow-sm hover:border-gold-500/60 transition space-y-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-forest-900 text-gold-400 flex items-center justify-center text-xl sm:text-2xl">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-forest-950">Simple Cash-Only Service</h3>
+                    <p class="text-sm text-forest-800/80 leading-relaxed">
+                        Transparent warkop pricing with straightforward <strong>Cash-Only</strong> payment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Bright & Gleaming Customer Reviews Section (4.8 / 5.0 across 33 Google Reviews) -->
+    <section id="reviews" class="py-16 sm:py-24 lg:py-28 bg-ivory border-b border-sage-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <!-- Gleaming Rating Banner -->
+            <div class="bg-gradient-to-r from-forest-900 via-forest-800 to-forest-900 text-ivory rounded-3xl p-6 sm:p-8 lg:p-10 mb-12 sm:mb-14 border border-gold-400/50 shadow-xl flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div class="space-y-2.5">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-gold-500/20 border border-gold-400/40 text-gold-300 text-xs font-bold tracking-wider uppercase">
+                        <i class="fa-solid fa-award mr-1.5 text-gold-400"></i> Google Maps Verified Rating
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-4xl font-bold text-white">What Our Guests Say</h2>
+                    <div class="flex flex-wrap items-center gap-3 pt-1">
+                        <div class="flex items-center gap-1 text-amber-400 text-xl sm:text-2xl star-shine">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-2xl sm:text-3xl font-extrabold text-gold-300">4.8</span>
+                        <span class="text-sm sm:text-base font-semibold text-white">/ 5.0</span>
+                        <span class="px-3 py-1 rounded-full bg-gold-400 text-forest-950 text-xs sm:text-sm font-extrabold shadow">
+                            33 Verified Reviews
+                        </span>
+                    </div>
+                </div>
+
+                <a href="https://maps.app.goo.gl/CFrMFuvMcj27n2Cb8" target="_blank" rel="noopener noreferrer" class="self-start lg:self-auto inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-gold-400 hover:bg-gold-300 text-forest-950 text-sm font-extrabold transition shadow-lg">
+                    <i class="fa-brands fa-google"></i>
+                    <span>View or Write a Review</span>
+                </a>
+            </div>
+
+            <!-- 3 Testimonial Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
+                <div class="bg-sage-100/80 p-6 sm:p-8 lg:p-9 rounded-3xl border border-gold-500/35 shadow-sm flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-1 text-amber-400 text-base star-shine">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs font-extrabold text-gold-600 bg-amber-100 px-2.5 py-0.5 rounded-full">5.0 ★</span>
+                        </div>
+                        <p class="text-sm sm:text-base text-forest-900/90 leading-relaxed italic">
+                            "One of the coziest spots in Benjeng! The Kopi Hitam Tubruk is rich and authentic, the seating is quiet enough to open a laptop, and the staff always greets you warmly."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3.5 pt-3 border-t border-sage-200">
+                        <div class="w-10 h-10 rounded-full bg-forest-900 text-gold-300 font-bold text-sm flex items-center justify-center">AR</div>
+                        <div>
+                            <p class="text-sm font-bold text-forest-950">Ahmad R.</p>
+                            <p class="text-xs text-forest-800/70">Local Guide • Gresik</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-sage-100/80 p-6 sm:p-8 lg:p-9 rounded-3xl border border-gold-500/35 shadow-sm flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-1 text-amber-400 text-base star-shine">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs font-extrabold text-gold-600 bg-amber-100 px-2.5 py-0.5 rounded-full">5.0 ★</span>
+                        </div>
+                        <p class="text-sm sm:text-base text-forest-900/90 leading-relaxed italic">
+                            "Great tea selection and delicious Pisang Goreng Keju Cokelat. Easy free parking right outside and open until 2 AM, making it our go-to hangout with friends."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3.5 pt-3 border-t border-sage-200">
+                        <div class="w-10 h-10 rounded-full bg-forest-900 text-gold-300 font-bold text-sm flex items-center justify-center">NF</div>
+                        <div>
+                            <p class="text-sm font-bold text-forest-950">Nadia F.</p>
+                            <p class="text-xs text-forest-800/70">University Student • Benjeng</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-sage-100/80 p-6 sm:p-8 lg:p-9 rounded-3xl border border-gold-500/35 shadow-sm flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-1 text-amber-400 text-base star-shine">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs font-extrabold text-gold-600 bg-amber-100 px-2.5 py-0.5 rounded-full">5.0 ★</span>
+                        </div>
+                        <p class="text-sm sm:text-base text-forest-900/90 leading-relaxed italic">
+                            "Clean, peaceful, and 100% Halal comfort food at very fair prices. Their Indomie Spesial Telur and Es Teh Tarik never disappoint after evening prayers."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3.5 pt-3 border-t border-sage-200">
+                        <div class="w-10 h-10 rounded-full bg-forest-900 text-gold-300 font-bold text-sm flex items-center justify-center">MH</div>
+                        <div>
+                            <p class="text-sm font-bold text-forest-950">Muhammad H.</p>
+                            <p class="text-xs text-forest-800/70">Verified Google Reviewer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Location, Hours & Contact Section -->
+    <section id="location" class="py-16 sm:py-24 lg:py-28 bg-sage-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
+            <div class="bg-forest-900 text-ivory rounded-[2rem] sm:rounded-[2.25rem] p-6 sm:p-10 lg:p-16 shadow-xl border border-gold-500/35 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-gold-500/20 text-gold-300 text-xs font-semibold tracking-wider uppercase">
+                        Visit Us in East Java
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-white leading-tight">
+                        WARKOP BASMALLAH
+                    </h2>
+                    <p class="text-sm sm:text-base text-sage-100/85 leading-relaxed max-w-xl">
+                        Located on Jl. Raya Klampok in Benjeng, Gresik. Drop by for dine-in, outdoor seating, or quick takeout—or message us directly on WhatsApp.
+                    </p>
+
+                    <div class="space-y-4 pt-1 text-sm sm:text-base text-sage-100">
+                        <div class="flex items-start gap-3.5 sm:gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-forest-950 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-white">Address</p>
+                                <p class="text-sage-100/85 text-xs sm:text-sm">Jl. Raya Klampok, Benjeng, Bulurejo, Kec. Benjeng, Kabupaten Gresik, Jawa Timur 61172, Indonesia</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 sm:gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-forest-950 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-white">Opening Hours</p>
+                                <p class="text-sage-100/85 text-xs sm:text-sm">Open Daily (Monday – Sunday): 6:00 AM – 2:00 AM</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5 sm:gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-forest-950 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-white">Phone &amp; WhatsApp</p>
+                                <a href="https://wa.me/6281553475699" target="_blank" rel="noopener noreferrer" class="text-gold-300 hover:underline font-medium text-sm sm:text-base">+62 815-5347-5699</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 pt-3">
+                        <a href="https://maps.app.goo.gl/CFrMFuvMcj27n2Cb8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base transition shadow-md">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span>Get Directions on Google Maps</span>
+                        </a>
+                        <a href="https://wa.me/6281553475699?text=Assalamu'alaikum%20WARKOP%20BASMALLAH,%20I%20would%20like%20to%20inquire%20or%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-forest-950 hover:bg-forest-800 text-ivory border border-gold-500/40 font-semibold px-6 sm:px-7 py-3.5 sm:py-4 rounded-full text-sm sm:text-base transition">
+                            <i class="fa-brands fa-whatsapp text-lg text-gold-400"></i>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="bg-forest-950 rounded-3xl p-4 border border-gold-500/35 shadow-lg space-y-3.5">
+                        <div class="relative overflow-hidden rounded-2xl aspect-[4/3] bg-forest-800">
+                            <iframe 
+                                title="WARKOP BASMALLAH Benjeng Gresik Location Map"
+                                src="https://maps.google.com/maps?q=WARKOP%20BASMALLAH%20Jl.%20Raya%20Klampok%20Benjeng%20Gresik&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <div class="flex items-center justify-between px-2 pb-1 text-xs text-sage-100/80">
+                            <span><i class="fa-solid fa-square-parking text-gold-400 mr-1.5"></i> Free Parking</span>
+                            <span><i class="fa-solid fa-money-bill-wave text-gold-400 mr-1.5"></i> Cash-Only</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimalist Footer -->
+    <footer class="bg-forest-950 text-sage-100/80 py-10 sm:py-12 px-4 sm:px-8 text-center border-t border-gold-500/20">
+        <p class="font-arabic text-2xl text-gold-300 mb-2" dir="rtl" lang="ar">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِين</p>
+        <p class="font-serif text-lg font-bold text-white tracking-wide">WARKOP BASMALLAH</p>
+        <p class="text-xs text-sage-100/70 mt-1">Jl. Raya Klampok, Benjeng, Kabupaten Gresik, Jawa Timur 61172 • Open Daily 6:00 AM – 2:00 AM</p>
+        <p class="text-xs text-sage-100/50 mt-3">© 2026 WARKOP BASMALLAH. All Rights Reserved.</p>
+    </footer>
+
+    <!-- WhatsApp Order Cart Drawer -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <div onclick="toggleCartDrawer()" class="absolute inset-0 bg-forest-950/60 backdrop-blur-xs"></div>
+        <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-ivory shadow-2xl flex flex-col justify-between border-l border-sage-200">
+            <div class="p-6 bg-forest-900 text-ivory flex items-center justify-between">
+                <div>
+                    <h3 class="font-serif text-xl font-bold text-gold-300">Your WhatsApp Order</h3>
+                    <p class="text-xs text-sage-100/80 mt-0.5">Send directly to +62 815-5347-5699 • Cash-Only</p>
+                </div>
+                <button onclick="toggleCartDrawer()" aria-label="Close Order Drawer" class="w-10 h-10 rounded-full bg-forest-800 text-ivory hover:bg-gold-500 hover:text-forest-950 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+
+            <div class="p-6 bg-sage-100 border-t border-sage-200 space-y-4">
+                <div class="flex items-center justify-between text-base font-bold text-forest-950">
+                    <span>Estimated Total (Cash):</span>
+                    <span id="cart-total-price" class="text-xl text-gold-600">Rp 0</span>
+                </div>
+                <input id="customer-name" type="text" placeholder="Your Name / Table or Takeout Note..." class="w-full px-4 py-3 rounded-2xl bg-ivory border border-sage-200 text-sm focus:outline-none focus:border-forest-800">
+                <button onclick="sendOrderToWhatsApp()" class="w-full py-4 rounded-2xl bg-forest-900 hover:bg-forest-800 text-ivory font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 transition shadow-md">
+                    <i class="fa-brands fa-whatsapp text-xl text-gold-400"></i>
+                    <span>Send Order to WhatsApp</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-forest-900 text-gold-300 border border-gold-500/50 px-6 py-3 rounded-full text-sm font-semibold shadow-xl">
+        Added to your order!
+    </div>
+
+    <script>
+        function formatIDR(amount) {
+            return 'Rp ' + amount.toLocaleString('id-ID');
+        }
+
+        const menuItems = [
+            {
+                id: 1,
+                name: "Kopi Hitam Tubruk Gresik",
+                category: "coffee",
+                price: 6000,
+                desc: "Traditional East Javanese dark-roasted black coffee brewed hot with rich aroma and bold body.",
+                image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80",
+                tag: "House Signature"
+            },
+            {
+                id: 2,
+                name: "Kopi Susu Gula Aren",
+                category: "coffee",
+                price: 12000,
+                desc: "Smooth house espresso blended with fresh milk and organic Indonesian palm sugar, served iced or hot.",
+                image: "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80",
+                tag: "Best Seller"
+            },
+            {
+                id: 3,
+                name: "Es Teh Tarik / Teh Manis Hangat",
+                category: "tea",
+                price: 6000,
+                desc: "Fragrant Indonesian black tea brewed fresh—available as frothy iced Teh Tarik or classic warm sweet tea.",
+                image: "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=80",
+                tag: "Great Tea"
+            },
+            {
+                id: 4,
+                name: "Wedang Jahe Susu Hangat",
+                category: "tea",
+                price: 10000,
+                desc: "Soothing crushed ginger infusion with creamy sweetened milk—ideal for cool Benjeng evenings.",
+                image: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80",
+                tag: "Evening Favorite"
+            },
+            {
+                id: 5,
+                name: "Indomie Goreng / Kuah Spesial Telur",
+                category: "food",
+                price: 13000,
+                desc: "Classic Indonesian comfort noodles cooked to order with farm egg, fresh greens, and fried shallots.",
+                image: "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=700&q=80",
+                tag: "100% Halal"
+            },
+            {
+                id: 6,
+                name: "Nasi Goreng Kampung Halal",
+                category: "food",
+                price: 16000,
+                desc: "Wok-fried Indonesian village rice seasoned with garlic, sweet soy sauce, egg, and crispy crackers.",
+                image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=80",
+                tag: "Hearty Meal"
+            },
+            {
+                id: 7,
+                name: "Pisang Goreng Keju Cokelat",
+                category: "food",
+                price: 12000,
+                desc: "Golden crispy fried ripe bananas topped generously with grated cheddar cheese and rich chocolate.",
+                image: "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80",
+                tag: "Warkop Classic"
+            },
+            {
+                id: 8,
+                name: "Roti Bakar Cokelat Keju",
+                category: "food",
+                price: 12000,
+                desc: "Thick-cut butter-toasted bread filled with melted chocolate sprinkles and savory shredded cheese.",
+                image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80",
+                tag: "Shareable Snack"
+            }
+        ];
+
+        let cart = [];
+
+        function renderMenu(category = 'all') {
+            const grid = document.getElementById('menu-grid');
+            const filtered = category === 'all' ? menuItems : menuItems.filter(item => item.category === category);
+
+            grid.innerHTML = filtered.map(item => `
+                <div class="bg-sage-50 rounded-3xl p-5 sm:p-6 border border-sage-200 hover:border-gold-500/70 transition flex flex-col sm:flex-row items-center gap-5 sm:gap-6">
+                    <div class="relative w-full sm:w-44 h-44 rounded-2xl overflow-hidden shrink-0 bg-forest-900">
+                        <img 
+                            src="${item.image}" 
+                            alt="${item.name}" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/400x400/14362D/FAF8F5?text=WARKOP+BASMALLAH';"
+                            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+                        >
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-forest-950/85 text-gold-300 text-[11px] font-semibold">
+                            ${item.tag}
+                        </span>
+                    </div>
+
+                    <div class="flex-1 flex flex-col justify-between w-full space-y-4">
+                        <div class="space-y-1.5">
+                            <div class="flex items-start justify-between gap-3">
+                                <h3 class="text-lg sm:text-xl font-bold text-forest-950 leading-snug">${item.name}</h3>
+                                <span class="text-base sm:text-lg font-extrabold text-gold-600 shrink-0">${formatIDR(item.price)}</span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-forest-800/80 leading-relaxed">${item.desc}</p>
+                        </div>
+
+                        <div>
+                            <button onclick="addToCart(${item.id})" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-ivory hover:bg-forest-900 text-forest-950 hover:text-ivory border border-gold-500/60 hover:border-forest-900 text-xs sm:text-sm font-semibold transition">
+                                <i class="fa-solid fa-plus text-xs"></i>
+                                <span>Add to Order</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterMenu(category) {
+            document.querySelectorAll('.category-tab').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.className = 'category-tab active shrink-0 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-forest-900 text-ivory transition shadow-sm';
+                } else {
+                    btn.className = 'category-tab shrink-0 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-xs sm:text-sm font-semibold bg-sage-100 text-forest-900 hover:bg-sage-200 transition';
+                }
+            });
+            renderMenu(category);
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast-notification');
+            toast.textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 2200);
+        }
+
+        function addToCart(id) {
+            const found = menuItems.find(item => item.id === id);
+            if (!found) return;
+
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...found, qty: 1 });
+            }
+            updateCartUI();
+            showToast(`✓ Added "${found.name}" to your order`);
+        }
+
+        function updateQty(id, delta) {
+            const idx = cart.findIndex(item => item.id === id);
+            if (idx === -1) return;
+
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) {
+                cart.splice(idx, 1);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items-container');
+            const badge = document.getElementById('cart-count-badge');
+            const totalEl = document.getElementById('cart-total-price');
+
+            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalQty;
+            totalEl.textContent = formatIDR(totalPrice);
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-16 text-forest-800/60 space-y-2.5">
+                        <i class="fa-solid fa-mug-hot text-4xl text-gold-500/70"></i>
+                        <p class="text-base font-semibold text-forest-950">Your order list is empty</p>
+                        <p class="text-xs max-w-xs mx-auto">Tap "+ Add to Order" on any coffee, tea, or snack to send your order via WhatsApp.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cart.map(item => `
+                <div class="flex items-center justify-between gap-4 bg-sage-50 p-4 rounded-2xl border border-sage-200">
+                    <div>
+                        <p class="font-bold text-sm sm:text-base text-forest-950">${item.name}</p>
+                        <p class="text-xs sm:text-sm text-gold-600 font-semibold mt-0.5">${formatIDR(item.price)} × ${item.qty} = ${formatIDR(item.price * item.qty)}</p>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <button onclick="updateQty(${item.id}, -1)" class="w-8 h-8 rounded-xl bg-ivory border border-sage-200 hover:bg-sage-200 text-forest-950 font-bold text-sm">-</button>
+                        <span class="text-sm font-bold w-5 text-center">${item.qty}</span>
+                        <button onclick="updateQty(${item.id}, 1)" class="w-8 h-8 rounded-xl bg-forest-900 text-ivory font-bold text-sm">+</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleMobileMenu() {
+            const drawer = document.getElementById('mobile-drawer');
+            const icon = document.getElementById('mobile-menu-icon');
+            drawer.classList.toggle('hidden');
+            if (drawer.classList.contains('hidden')) {
+                icon.classList.replace('fa-xmark', 'fa-bars');
+            } else {
+                icon.classList.replace('fa-bars', 'fa-xmark');
+            }
+        }
+
+        function toggleCartDrawer() {
+            document.getElementById('cart-drawer').classList.toggle('hidden');
+        }
+
+        function sendOrderToWhatsApp() {
+            if (cart.length === 0) {
+                showToast("Please add items from the menu first!");
+                return;
+            }
+
+            const customerName = document.getElementById('customer-name').value.trim() || "Guest";
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            let text = `Assalamu'alaikum *WARKOP BASMALLAH* (Benjeng, Gresik),\nI would like to place the following order:\n\n`;
+            cart.forEach((item, index) => {
+                text += `${index + 1}. ${item.name} (${item.qty}x) - ${formatIDR(item.price * item.qty)}\n`;
+            });
+            text += `\n*Estimated Total:* ${formatIDR(totalPrice)} (Cash)\n*Name / Note:* ${customerName}\n\nJazakallahu Khairan!`;
+
+            const whatsappNumber = "6281553475699";
+            const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderMenu('all');
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
